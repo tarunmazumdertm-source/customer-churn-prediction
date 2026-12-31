@@ -1,0 +1,77 @@
+{
+  "project": "Customer churn — subscription retention",
+  "data": "Synthetic anonymized subscription records, no personal identifiers.",
+  "evaluation": {
+    "threshold": 0.175,
+    "accuracy": 0.7107142857142857,
+    "precision": 0.32432432432432434,
+    "recall": 0.6906474820143885,
+    "f1": 0.4413793103448276,
+    "roc_auc": 0.7556727798930614,
+    "average_precision": 0.42933972805229076,
+    "test_count": 840,
+    "positive_rate": 0.16547619047619047
+  },
+  "split": "Stratified train/validation/test; threshold selected only on validation.",
+  "standardized_coefficients": {
+    "tenure_months": -0.501,
+    "support_tickets": 0.551,
+    "monthly_bill": 0.236,
+    "usage_change": -0.515,
+    "late_payment": 0.191,
+    "annual_contract": -0.295
+  },
+  "example_reviews": [
+    {
+      "tenure_months": 8,
+      "support_tickets": 4,
+      "monthly_bill": 49.932,
+      "usage_change": -0.431,
+      "late_payment": 1,
+      "annual_contract": 0,
+      "risk_score": 0.826,
+      "review": true
+    },
+    {
+      "tenure_months": 14,
+      "support_tickets": 3,
+      "monthly_bill": 73.719,
+      "usage_change": -0.441,
+      "late_payment": 1,
+      "annual_contract": 0,
+      "risk_score": 0.793,
+      "review": true
+    },
+    {
+      "tenure_months": 7,
+      "support_tickets": 5,
+      "monthly_bill": 35.536,
+      "usage_change": -0.415,
+      "late_payment": 0,
+      "annual_contract": 0,
+      "risk_score": 0.774,
+      "review": true
+    },
+    {
+      "tenure_months": 38,
+      "support_tickets": 5,
+      "monthly_bill": 84.712,
+      "usage_change": -0.24,
+      "late_payment": 0,
+      "annual_contract": 0,
+      "risk_score": 0.74,
+      "review": true
+    },
+    {
+      "tenure_months": 32,
+      "support_tickets": 2,
+      "monthly_bill": 70.318,
+      "usage_change": -0.803,
+      "late_payment": 1,
+      "annual_contract": 0,
+      "risk_score": 0.709,
+      "review": true
+    }
+  ],
+  "decision": "Prioritize service improvement offers; do not make automated eligibility decisions."
+}
